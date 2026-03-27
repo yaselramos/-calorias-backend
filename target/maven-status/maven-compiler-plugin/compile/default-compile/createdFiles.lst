@@ -1,9 +1,0 @@
-com/calories/backend/repository/ActivityRepository.class
-com/calories/backend/config/WebConfig.class
-com/calories/backend/service/ActivityService.class
-com/calories/backend/dto/ActivityDto.class
-com/calories/backend/controller/ActivityController.class
-com/calories/backend/entity/ActivityEntity.class
-com/calories/backend/dto/BulkSaveActivitiesRequest.class
-com/calories/backend/CaloriesBackendApplication.class
-com/calories/backend/controller/ApiExceptionHandler.class
