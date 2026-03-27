@@ -1,0 +1,9 @@
+/Users/familia/Desktop/TypeScript/calorias/calories/backend/src/main/java/com/calories/backend/CaloriesBackendApplication.java
+/Users/familia/Desktop/TypeScript/calorias/calories/backend/src/main/java/com/calories/backend/config/WebConfig.java
+/Users/familia/Desktop/TypeScript/calorias/calories/backend/src/main/java/com/calories/backend/controller/ActivityController.java
+/Users/familia/Desktop/TypeScript/calorias/calories/backend/src/main/java/com/calories/backend/controller/ApiExceptionHandler.java
+/Users/familia/Desktop/TypeScript/calorias/calories/backend/src/main/java/com/calories/backend/dto/ActivityDto.java
+/Users/familia/Desktop/TypeScript/calorias/calories/backend/src/main/java/com/calories/backend/dto/BulkSaveActivitiesRequest.java
+/Users/familia/Desktop/TypeScript/calorias/calories/backend/src/main/java/com/calories/backend/entity/ActivityEntity.java
+/Users/familia/Desktop/TypeScript/calorias/calories/backend/src/main/java/com/calories/backend/repository/ActivityRepository.java
+/Users/familia/Desktop/TypeScript/calorias/calories/backend/src/main/java/com/calories/backend/service/ActivityService.java
